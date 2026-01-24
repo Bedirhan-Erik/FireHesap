@@ -22,7 +22,7 @@ Tekstil üretiminde ham madde verimliliği karlılık için kritiktir. Bu uygula
 ##  Teknik Detaylar
 - **Dil:** C#
 
-- ##Framework:## .NET Framework / .NET Core
+- **Framework:** .NET Framework / .NET Core
 
 - **Veri Tabanı:** Microsoft SQL Server
 
