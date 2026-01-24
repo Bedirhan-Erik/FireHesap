@@ -20,15 +20,15 @@ Tekstil üretiminde ham madde verimliliği karlılık için kritiktir. Bu uygula
 - **Kullanıcı Dostu Arayüz:** Tekstil atölye ortamında hızlı veri girişine uygun tasarım.
 
 ##  Teknik Detaylar
-- ##Dil:## C#
+- **Dil:** C#
 
 - ##Framework:## .NET Framework / .NET Core
 
-- ##Veri Tabanı:## Microsoft SQL Server
+- **Veri Tabanı:** Microsoft SQL Server
 
-- ##Veri Erişimi:## ADO.NET (SqlClient) — Veri tabanı bağlantısı ve sorgu yönetimi için System.Data.SqlClient kütüphanesi kullanılmıştır.
+- **Veri Erişimi:** ADO.NET (SqlClient) — Veri tabanı bağlantısı ve sorgu yönetimi için System.Data.SqlClient kütüphanesi kullanılmıştır.
 
-- ##Mimari:## Proje, veri tabanı işlemlerini ve iş mantığını birbirinden ayıran bir yapıda kurgulanmıştır.
+- **Mimari:** Proje, veri tabanı işlemlerini ve iş mantığını birbirinden ayıran bir yapıda kurgulanmıştır.
 
 ##  Uygulama Görselleri
 <img width="1916" height="1016" alt="Ekran görüntüsü 2026-01-24 224722" src="https://github.com/user-attachments/assets/d796bb3a-73fa-4c5a-8947-f11818f881bf" />
